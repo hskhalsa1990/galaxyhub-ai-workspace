@@ -1,0 +1,14 @@
+# Extra dependencies for the optional features (pip). Full env: environment.yml
+fastapi
+uvicorn
+matplotlib
+scipy
+scikit-learn
+# RDKit: needed for --strategy scaffold and fingerprints. Install via conda-forge
+# (`conda install -c conda-forge rdkit`) for the most reliable wheel.
+rdkit
+# Lightning 2.x unified package (replaces pytorch_lightning). Target pin: verify with
+# `pip index versions lightning` before use; see UPGRADE.md step 1 and 3.
+lightning>=2.4,<3
+# jsonargparse: Lightning 2.x needs a newer release than the 4.23.1 pinned in environment.yml.
+jsonargparse>=4.27
