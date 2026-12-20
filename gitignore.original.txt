@@ -1,0 +1,15 @@
+# secrets and personal data
+config/openrouter.conf
+config/*.key
+data/chats/
+data/memory/
+data/vault/
+logs/
+tmp/
+temp/
+cache/
+*.bak
+__pycache__/
+*.pyc
+python/venv/
+.ipynb_checkpoints/

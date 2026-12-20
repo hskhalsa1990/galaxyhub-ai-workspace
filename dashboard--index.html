@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GalaxyHub Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>🌌 GalaxyHub</h2>
+<button data-view="chat">💬 AI Chat</button>
+<button data-view="memory">🧠 Memory</button>
+<button data-view="vault">📚 Vault</button>
+<button data-view="prompts">✨ Prompts</button>
+<button data-view="chats">🗂 Chats</button>
+<button data-view="projects">📂 Projects</button>
+<button data-view="modules">🧩 Modules</button>
+<div id="status" class="status">Backend: checking…</div>
+</div>
+
+<div class="main">
+<h1 id="title">AI Chat</h1>
+
+<div id="chat-view" class="view">
+<div class="toolbar">
+<label>Provider
+<select id="provider">
+<option value="ollama">Ollama (local)</option>
+<option value="openrouter">OpenRouter (cloud)</option>
+</select>
+</label>
+<button id="clear">Clear</button>
+</div>
+<div class="chat" id="chat">
+<div class="message ai">GalaxyHub Dashboard Ready.</div>
+</div>
+<input id="prompt" placeholder="Type here and press Enter…" autocomplete="off">
+</div>
+
+<div id="list-view" class="view" hidden>
+<form id="note-form" hidden>
+<input id="note" placeholder="New memory note…" maxlength="500" autocomplete="off">
+</form>
+<form id="search-form" hidden>
+<input id="search" placeholder="Search the vault…" maxlength="200" autocomplete="off">
+</form>
+<ul id="list" class="list"></ul>
+</div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
